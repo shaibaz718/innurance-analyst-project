@@ -112,7 +112,7 @@ SQL queries were used for:
 
 ### Insurance Dashboard
 
-![Insurance Dashboard](insurance_dashboard.png)
+![Insurance Dashboard](insurance_analysys_bi.jpeg)
 
 ## Business Benefits
 
