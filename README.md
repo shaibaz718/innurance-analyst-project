@@ -112,7 +112,17 @@ SQL queries were used for:
 
 ### Insurance Dashboard
 
+excel
 ![Insurance Dashboard](insurance_analysys_bi.jpeg)
+
+tableau
+
+![Insurance Dashboard](insurance_Analysis1.jpeg)
+
+power_bi
+
+![Insurance Dashboard](insurance_analiysis_exe.jpeg)
+
 
 ## Business Benefits
 
